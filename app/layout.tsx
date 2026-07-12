@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Imprint",
+  title: "Impact",
   icons: {
     icon: "/browserIcon.png",
   },

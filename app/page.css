@@ -4,38 +4,51 @@
   margin: 0;
   padding: 0;
 }
-.content {
+.container {
+  margin-top: 10px;
+}
+.videoText {
   display: flex;
   flex-direction: column;
-  margin-top: 10px;
-  margin-left: 45%;
+  align-items: center;
+  justify-content: center;
+  margin-top: -25%;
+  margin-bottom: 20%;
+  margin-left: 3%;
+  z-index: 1;
 }
 .title {
-  display: flex;
-  flex-direction: row;
   font-size: 50px;
   font-weight: bold;
+  letter-spacing: 15px;
+}
+/* rotating earth video*/
+.video {
+  display: flex;
   align-items: center;
-  margin-top: 5%;
-  margin-left: 38%;
+  justify-content: center;
+  margin-top: 8%;
+  margin-left: 18%;
 }
-.image {
-  height: 30%;
-  width: 25%;
-  margin-bottom: 3%;
+.statement {
+  margin-top: 3%;
+  font-size: 20px;
 }
-.bullets {
-  margin-bottom: 5%;
-}
-.mission-btn {
+button {
   border-radius: 25px;
   border: solid 1px white;
-  padding: 2%;
+  padding: 1.2%;
   color: #fff;
+  cursor: pointer;
+  width: 15%;
+  height: 15%;
+  align-items: center;
+  margin-top: 2%;
 }
-.mission-btn:hover {
-  background-color: #1a1a1a;
+button:hover {
+  background-color: #23703b;
 }
+/*
 .scan-btn {
   border-radius: 25px;
   padding: 2%;
@@ -45,3 +58,4 @@
 .scan-btn:hover {
   background-color: #ccc;
 }
+*/
